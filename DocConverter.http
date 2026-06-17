@@ -1,0 +1,6 @@
+@DocConverter_HostAddress = http://localhost:5072
+
+GET {{DocConverter_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
